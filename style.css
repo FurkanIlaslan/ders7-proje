@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url("yildiz.gif");
+}
+
+.kapsayici{
+    width: 600px;
+    height: 600px;
+    border: 2px solid black;
+    margin: auto;
+    margin-top: 100px;
+    padding: 15px;
+    background-color: yellow;
+}
+
+.kutu-1, .kutu-2, .kutu-3{
+    width: 150px;
+    height: 150px;
+    border: 2px solid black;
+}
+
+.kutu-1{
+    background-color: green;
+}
+
+.kutu-2{
+    margin-left: 200px;
+    margin-top: 40px;
+    background-color: orange;
+}
+
+.kutu-3{
+    margin-left: 400px;
+    margin-top: 50px;
+    background-color: blue;
+}
+
+.kucuk-kutu-1{
+    width: 75px;
+    height: 75px;
+    background-color: orange;
+    margin-left: 30px;
+    margin-top: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.kucuk-kutu-1:hover img{
+    transform: scale(1.1) rotate(360deg);
+}
+
+.kucuk-kutu-2{
+    width: 75px;
+    height: 75px;
+    background-color: darkred;
+    margin: auto;
+    margin-top: 10px;
+    border-radius: 50%;
+    padding: 15px;
+    transition: all 0.3s;
+}
+
+.kucuk-kutu-2:hover{
+    background-color: red;
+}
+
+.kucuk-kutu-2:hover .youtube-logo{
+    transform: scale(1.1) rotate(360deg);
+}
+
+.kucuk-kutu-3{
+    width: 75px;
+    height: 75px;
+    background-color: green;
+    margin-left: 60px;
+    margin-top: 60px;
+    border-radius: 50%;
+}
+
+.kucuk-kutu-1 a .instagram-logo{
+    width: 100%;
+    border-radius: 50%;
+    transition: all 0.5s;
+}
+
+.kucuk-kutu-2 a .youtube-logo{
+    width: 100%;
+    border-radius: 50%;
+    transition: all 0.3s;
+}
+
+.kucuk-kutu-3 a .facebook-logo{
+    width: 100%;
+    border-radius: 50%;
+}
+
